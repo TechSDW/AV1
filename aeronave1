@@ -1,0 +1,41 @@
+
+=============== Aeronave: Código 1 ===============
+
+Modelo: Avião do Taco
+Tipo: Comercial
+Capacidade de pessoas: 100
+Alcance Máximo: 20km
+
+---------------------- Peças Utilizadas -----------------------
+
+=> Peça Motor
+   Tipo: Importada
+   Fornecedor: Produção Espacial
+   Status: Em Transporte
+        
+---------------------- Etapas de Produção ---------------------
+
+======> Etapa Correção de ar
+        Prazo: 20
+        Status: Pendente
+        Funcionários responsáveis:
+
+==========> Funcionário Cláudio
+            Telefone: (12) 123123
+            Endereço: Rua Bela Vista
+            Usuário: claudioTrabalhador
+            Permissão: Operador
+        
+==========> Funcionário Jorge
+            Telefone: (48) 12738912
+            Endereço: Rua das Pamonhas
+            Usuário: dhorge@jorge
+            Permissão: Engenheiro
+        
+---------------------- Testes Realizados ----------------------
+
+===> Teste Aerodinâmico
+     Resultado: Aprovado
+        
+===============================================================
+        
